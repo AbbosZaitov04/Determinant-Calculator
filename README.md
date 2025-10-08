@@ -14,7 +14,7 @@ So, I built this simple Python program that recursively computes determinants fo
 
 ---
 
-## ⚙Installation
+## Installation
 Make sure you have Python and NumPy installed:
 
 ```bash
